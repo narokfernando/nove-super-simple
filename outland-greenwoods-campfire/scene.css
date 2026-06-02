@@ -1,0 +1,53 @@
+ :root {
+    color-scheme: dark;
+}
+#scene {
+    position: relative;
+    margin: 100px auto;
+    width: 700px;
+    height: 600px;
+    outline: 1px solid grey;
+}
+
+.hero {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    outline: 1px solid grey;
+    cursor: pointer;
+}
+
+#step1 {
+    position: absolute;
+    top: 500px;
+    left: 300px;
+    display: block;
+    width: 100px;
+    height: 100px;
+    outline: 1px solid grey;
+}
+
+#lu {
+    top: 200px;
+    left: 100px;
+}
+#arthur {
+    top: 100px;
+    left: 200px;
+}
+#sarah {
+    top: 100px;
+    left: 400px;
+}
+#donna {
+    top: 200px;
+    left: 500px;
+}
+#molly {
+    top: 300px;
+    left: 400px;
+}
+#shiny {
+    top: 300px;
+    left: 200px;
+}
